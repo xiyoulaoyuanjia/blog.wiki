@@ -1,0 +1,1 @@
+[about openssl](http://www.ibm.com/developerworks/linux/library/l-openssl/index.html)
