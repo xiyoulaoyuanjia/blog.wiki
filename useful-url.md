@@ -3,3 +3,7 @@
 [SSL Programming Tutorial](http://h71000.www7.hp.com/doc/83final/ba554_90007/ch04s03.html)
 
 [ssl 握手协议](http://www.gxu.edu.cn/college/hxhgxy/sec/COURSE/ch13/3.htm)
+
+[ flask 0.8 中文教程](http://dormousehole.readthedocs.org/en/latest/index.html)
+
+[Xah Linux Tutorial](http://xahlee.info/linux/linux_index.html)
