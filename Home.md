@@ -3,10 +3,10 @@
 
 >* filter 相当于 过滤器 
 
-`>>>a=[1,2,3,4,5,6,7]
->>>b=filter(lambda x:x>5, a)
->>>print b
->>>[6,7]`
+    >>>a=[1,2,3,4,5,6,7]
+    >>>b=filter(lambda x:x>5, a)
+    >>>print b
+    >>>[6,7]
 
 >* reduce 迭代器 
 
