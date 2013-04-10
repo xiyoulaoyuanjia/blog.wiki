@@ -7,3 +7,5 @@
 [ flask 0.8 中文教程](http://dormousehole.readthedocs.org/en/latest/index.html)
 
 [Xah Linux Tutorial](http://xahlee.info/linux/linux_index.html)
+
+[the best ways to recover data](http://www.makeuseof.com/tag/the-best-ways-to-recover-data-on-linux/)
