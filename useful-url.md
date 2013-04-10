@@ -9,3 +9,5 @@
 [Xah Linux Tutorial](http://xahlee.info/linux/linux_index.html)
 
 [the best ways to recover data](http://www.makeuseof.com/tag/the-best-ways-to-recover-data-on-linux/)
+
+[Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/preface.html)   learn and customize Vim
