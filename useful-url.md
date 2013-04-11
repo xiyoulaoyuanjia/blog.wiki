@@ -11,3 +11,5 @@
 [the best ways to recover data](http://www.makeuseof.com/tag/the-best-ways-to-recover-data-on-linux/)
 
 [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/preface.html)   learn and customize Vim
+
+[30种css导航栏](http://coolshell.cn/articles/562.html)
