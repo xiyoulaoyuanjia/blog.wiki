@@ -13,3 +13,5 @@
 [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/preface.html)   learn and customize Vim
 
 [30种css导航栏](http://coolshell.cn/articles/562.html)
+
+[many calendars for blogs](http://www.vertex42.com/calendars/calendars-for-blogs.html)
