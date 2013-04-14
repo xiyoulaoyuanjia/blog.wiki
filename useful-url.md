@@ -22,3 +22,8 @@
 
 [wireshark](http://www.cnblogs.com/TankXiao/archive/2012/10/10/2711777.html)
 
+
+[linux服务器RPM包制作](http://cloudbbs.org/forum.php?mod=viewthread&tid=13065)
+
+
+
