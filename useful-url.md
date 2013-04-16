@@ -26,3 +26,8 @@
 [linux服务器RPM包制作](http://cloudbbs.org/forum.php?mod=viewthread&tid=13065)
 
 [pyQt4   tutorial](http://zetcode.com/tutorials/pyqt4/)
+
+[WTForms](http://wtforms.simplecodes.com/docs/1.0.3/)
+
+[flask-WTF](http://pythonhosted.org/Flask-WTF/)
+
