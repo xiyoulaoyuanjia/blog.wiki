@@ -32,3 +32,6 @@
 [flask-WTF](http://pythonhosted.org/Flask-WTF/)
 
 [go github](http://www.worldhello.net/gotgithub/)
+
+[chinese lunar library for linux](https://code.google.com/p/liblunar/)
+
