@@ -36,3 +36,6 @@
 [chinese lunar library for linux](https://code.google.com/p/liblunar/)
 
 [whosis](http://who.is/)
+
+[Chrome官方插件开发文档](https://github.com/sneezry/Dualx/wiki/Getting-Started:-%E9%85%8D%E7%BD%AEChrome%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E7%9A%84Dualx)
+
