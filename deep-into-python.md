@@ -18,3 +18,18 @@
 
     >>>map(lambda x:x+3, a) #这里的a同上
     >>>[3,4,5,6,7,8,9,10]
+
+**python 自定义了一个单元测试框架 unittest**
+
+>* 定义一个继承 unittest.TestCase 的 测试用例类
+>* 定义setUp和tearDown，在每个测试用例前后做一些辅助工作
+>* 定义测试用例，名字以test开头
+>* 一个测试用例应该只测试一个方面，测试目的和测试内容应很明确。主要是调用assertEqual、assertRaises等断言方法判断程序执行结果和预期值是否相符。
+>* 调用unittest.main()启动测试
+>* 如果测试未通过，会输出相应的错误提示。如果测试全部通过则不显示任何东西，这时可以添加-v参数显示详细信息。
+
+详细信息[这里](http://docs.python.org/2/library/unittest.html)
+
+
+
+
