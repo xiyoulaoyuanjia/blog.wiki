@@ -14,6 +14,38 @@
     >>>reduce(lambda x,y:x+y,a)
     15
 
+可以看看 python [官方的解释](http://docs.python.org/2/library/functions.html#reduce)
+
+`def reduce(function, iterable, initializer=None):
+    it = iter(iterable)
+    if initializer is None:
+        try:
+            initializer = next(it)
+        except StopIteration:
+            raise TypeError('reduce() of empty sequence with no initial value')
+    accum_value = initializer
+    for x in it:
+        accum_value = function(accum_value, x)
+    return accum_value`
+
+code can tell you everyting
+
+在来一个例子：
+
+`#!python
+import os
+join=os.path.join
+def mkdirs(path):
+    def _md(acc, next):
+        target = join(acc, next)
+        os.path.exists(target) or os.mkdir(target)
+        return target
+    reduce(_md, path.split(os.path.sep), '')
+`
+
+
+
+
 >* map 映射
 
     >>>map(lambda x:x+3, a) #这里的a同上
@@ -45,7 +77,5 @@ __Easy, powerful access to Python functions from the command line__
 
 >* python ./setup.py install --record install.txt
 >* cat install.txt | xargs rm -rf
-
-
 
 
