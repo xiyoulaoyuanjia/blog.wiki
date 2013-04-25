@@ -16,17 +16,17 @@
 
 可以看看 python [官方的解释](http://docs.python.org/2/library/functions.html#reduce)
 
-   def reduce(function, iterable, initializer=None):
-        it = iter(iterable)
-        if initializer is None:
-            try:
-                initializer = next(it)
-            except StopIteration:
-                raise TypeError('reduce() of empty sequence with no initial value')
-        accum_value = initializer
-        for x in it:
-            accum_value = function(accum_value, x)
-        return accum_value
+       def reduce(function, iterable, initializer=None):
+            it = iter(iterable)
+            if initializer is None:
+                try:
+                    initializer = next(it)
+                except StopIteration:
+                    raise TypeError('reduce() of empty sequence with no initial value')
+            accum_value = initializer
+            for x in it:
+                accum_value = function(accum_value, x)
+            return accum_value
 
 code can tell you everyting
 
