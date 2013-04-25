@@ -31,7 +31,7 @@
 详细信息[这里](http://docs.python.org/2/library/unittest.html)
 
 
-**How to pip install packages according to requirements.txt **
+**How to pip install packages according to requirements.txt**
 
 pip install -r requirements.txt
 
