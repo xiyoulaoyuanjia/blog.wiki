@@ -110,21 +110,21 @@ if __name__ == "__main__":
 another use
 
 
-def serve(address='127.0.0.1', port=8000):
-    '''Serve the rendered book with a local webserver.
-
-    :param address: The address to bind the server to (default: 127.0.0.1)
-    :param port: The port to bind the server to (default: 8000)
-
-    '''
-    import SimpleHTTPServer, SocketServer
-
-    os.chdir(join('build', 'html'))
-    server = SocketServer.TCPServer((address, port),
-                                    SimpleHTTPServer.SimpleHTTPRequestHandler)
-
-    print "Serving book at http://%s:%d" % (address, port)
-    server.serve_forever()
+    def serve(address='127.0.0.1', port=8000):
+        '''Serve the rendered book with a local webserver.
+    
+        :param address: The address to bind the server to (default: 127.0.0.1)
+        :param port: The port to bind the server to (default: 8000)
+    
+        '''
+        import SimpleHTTPServer, SocketServer
+    
+        os.chdir(join('build', 'html'))
+        server = SocketServer.TCPServer((address, port),
+                                        SimpleHTTPServer.SimpleHTTPRequestHandler)
+    
+        print "Serving book at http://%s:%d" % (address, port)
+        server.serve_forever()
 
 
 
