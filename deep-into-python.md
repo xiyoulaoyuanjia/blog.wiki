@@ -74,3 +74,60 @@ __Easy, powerful access to Python functions from the command line__
 
 >* python ./setup.py install --record install.txt
 >* cat install.txt | xargs rm -rf
+
+
+**a very easy tcp server**
+
+import SocketServer
+
+class MyTCPHandler(SocketServer.BaseRequestHandler):
+    """
+    The RequestHandler class for our server.
+
+    It is instantiated once per connection to the server, and must
+    override the handle() method to implement communication to the
+    client.
+    """
+
+    def handle(self):
+        # self.request is the TCP socket connected to the client
+        self.data = self.request.recv(1024).strip()
+        print "{} wrote:".format(self.client_address[0])
+        print self.data
+        # just send back the same data, but upper-cased
+        self.request.sendall(self.data.upper())
+
+if __name__ == "__main__":
+    HOST, PORT = "localhost", 9999
+
+    # Create the server, binding to localhost on port 9999
+    server = SocketServer.TCPServer((HOST, PORT), MyTCPHandler)
+
+    # Activate the server; this will keep running until you
+    # interrupt the program with Ctrl-C
+    server.serve_forever()
+
+another use
+
+
+def serve(address='127.0.0.1', port=8000):
+    '''Serve the rendered book with a local webserver.
+
+    :param address: The address to bind the server to (default: 127.0.0.1)
+    :param port: The port to bind the server to (default: 8000)
+
+    '''
+    import SimpleHTTPServer, SocketServer
+
+    os.chdir(join('build', 'html'))
+    server = SocketServer.TCPServer((address, port),
+                                    SimpleHTTPServer.SimpleHTTPRequestHandler)
+
+    print "Serving book at http://%s:%d" % (address, port)
+    server.serve_forever()
+
+
+
+
+
+
