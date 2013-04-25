@@ -35,3 +35,17 @@
 
 pip install -r requirements.txt
 
+**python 中的 Baker**
+
+__Easy, powerful access to Python functions from the command line__
+
+[example and describtion](https://pypi.python.org/pypi/Baker/)
+
+**how to detele setup.py package**
+
+>* python ./setup.py install --record install.txt
+>* cat install.txt | xargs rm -rf
+
+
+
+
