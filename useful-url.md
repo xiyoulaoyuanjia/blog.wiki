@@ -41,3 +41,17 @@
 
 [互联网网站的反爬虫策略](http://robbinfan.com/blog/11/anti-crawler-strategy)
 
+[Meteor.js](http://yauh.de/articles/376/best-learning-resources-for-meteorjs)
+
+[itkoala 运维博客](http://www.itkoala.com/)  
+
+[How to build a Bot Trap and keep bad bots away from a web site](http://www.kloth.net/internet/bottrap.php)
+
+[The easiest way to share localhost web servers to the rest of the world](http://progrium.com/localtunnel/)
+
+[从外网访问内网主机](http://blog.linjunhalida.com/blog/reverse-ssh/)
+
+[modern cv latex template for resume](https://www.sharelatex.com/templates/cv#sthash.58joOWrd.iqIkriA0.dpbs)
+
+
+
