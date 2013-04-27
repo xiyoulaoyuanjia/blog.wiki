@@ -54,4 +54,12 @@
 [modern cv latex template for resume](https://www.sharelatex.com/templates/cv#sthash.58joOWrd.iqIkriA0.dpbs)
 
 
+[JavaScript implementations of standard and secure cryptographic algorithms](https://code.google.com/p/crypto-js/#Quick-start_Guide)
+
+
+[XMLHttpRequest API](http://www.w3.org/TR/XMLHttpRequest/)
+
+
+[404 你懂得](http://www.cnblogs.com/lhb25/archive/2012/08/04/really-cool-and-creative-404-error-pages.html)
+
 
