@@ -128,6 +128,36 @@ another use
 
 
 
+字符串 "u672au77e5u7684u7cfbu5217" 转换为 "\u672a\u77e5\u7684\u7cfb\u5217" 再转换为 unicode编码
+
+
+    import json   
+    s = 'u672au77e5u7684u7cfbu5217'
+    u = json.loads('"' + s.replace('u', '\\u') + '"')
+    print u, type(u)
+
+>
+
+    s = 'u672au77e5u7684u7cfbu5217'
+    print ''.join([unichr(int(x, 16)) for x in s.split('u')[1:]])
+
+>
+
+    import re
+    print ''.join([unichr(int(x, 16)) for x in re.findall('u(....)', s)])
+
+>
+
+    import re
+    print eval(re.sub('u(....)', r"u'\u\1'", s))
+
+>
+
+    print a.replace('u',r'\u').decode('unicode-escape')
+
+>
+
+个人更喜欢最后一个。。
 
 
 
