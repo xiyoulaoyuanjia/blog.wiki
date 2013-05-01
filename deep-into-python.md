@@ -194,7 +194,11 @@ GIL 的全称是 Global Interpreter Lock 也就是 全局解释器锁。GIL 是�
 >* 使用ctype 具体看[这里](http://zhuoqiang.me/python-thread-gil-and-ctypes.html)
 
 
+**sys.setdefaultencoding is evil**
 
+ The problem is that people tend to add a sitecustomize.py in their environment, then work with str() and unicode() calls and forget about doing it right. The result is a   major misused of strings and unicodes and the code created will be buggy on other computers.  
+
+[more detail](http://ziade.org/2008/01/08/syssetdefaultencoding-is-evil/)
 
 
 
