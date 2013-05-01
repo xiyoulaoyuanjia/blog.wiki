@@ -159,5 +159,80 @@ another use
 
 个人更喜欢最后一个。。
 
+**关于python中的GIL 的问题 **
+
+我们知道现代计算机编程语言一般可以充分利用计算机的cpu资源。常用包括两种方法
+线程与进程
+
+    import threading
+    def dead_loop():
+        while True:
+            pass
+    
+    t = threading.Thread(target=dead_loop)
+    t.start()
+    
+    dead_loop()
+    
+    t.join()
+
+例如上面的两个线程。。最多只能占用50%多的cpu。而没有占用100% cpu。这里的原因是因为 GIL的影响
+GIL 的全称是 Global Interpreter Lock 也就是 全局解释器锁。GIL 是一个全局线程锁，也就是
+当python线程执行任何python代码时都必须获得这把GIL。
+
+多线程是允许的，但是多个线程的总频不会超过解释器这个线程的单频，
+也就是多个线程可以在多个核上跑，但总效率加起来是超不过一个核的效率的，
+因为都要过解释器这关，而解释器只能让大家排队来，就是因为GIL的存在
+
+之所以在python3中仍然使用这个。。可能也真是历史遗留问题。。当年python 设计时 双核cpu
+使用的很少。
+
+解决 python的这个问题常用以下几种方法
+
+>* 使用多进程。当然这个过于 重量级
+
+>* 使用ctype 具体看[这里](http://zhuoqiang.me/python-thread-gil-and-ctypes.html)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
