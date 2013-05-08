@@ -201,6 +201,8 @@ GIL 的全称是 Global Interpreter Lock 也就是 全局解释器锁。GIL 是�
 [more detail](http://ziade.org/2008/01/08/syssetdefaultencoding-is-evil/)
 
 **python调用c常用方法**
+
+
 推荐：cffi库    [doc](https://cffi.readthedocs.org/en/release-0.6/)
 其次：Cython    常见的python实现方式..当然可以调用c语言..
 再次：SWIG     （有个人感情色彩，我不喜欢在脚本语言项目中引入编译环节） http://www.swig.org/Doc1.3/Python.html
