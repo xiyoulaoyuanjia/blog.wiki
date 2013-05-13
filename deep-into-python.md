@@ -211,11 +211,62 @@ GIL 的全称是 Global Interpreter Lock 也就是 全局解释器锁。GIL 是�
 
 另外还有一个 ctype [doc](http://docs.python.org/2/library/ctypes.html)
 
+**python 抗反向工程**
+
+最佳方案是用Cython编译到C。然后在编译到.pyd/.so
+
+**新浪sae  import sqlite3 出错**
+
+错误信息:ImportError: No module named _sqlite3
+
+查了一下有人说原因是   "在Linux下面需要先装sqlite再装Python否则会出现“No module named _sqlite3”的错误:"
+
+不过话说..新浪是不允许写文件的.那这样 sqlite3 其实也没有什么用了....
 
 
+    f = []
+    
+    for i in range(10):
+      def callback():
+        print i
+      f.append(callback)
+    
+    f[5]()
+    
+    f = []
+    
+    for i in range(10):
+      def callback(i=i):
+        print i
+      f.append(callback)
+    
+    f[5]()
+        
+    def counter(start_at=0):
+        count=[start_at]
+        def incr():
+                count[0]+=1
+                return count[0]
+        return incr
+    
+    a=counter(5)
+    b=counter(10)
+    print a()
+    print b()
+    print a()
+    print b()
+    
+    6
+    11
+    7
+    12
+
+**x if c else y** 
+
+The expression x if C else y first evaluates the condition, C (not x); if C is true, x is evaluated and its value is returned; otherwise, y is evaluated and its value is returned.
 
 
-
+**twisted 特点 1. 全面的协议. 2. 面向事件的网络编程**
 
 
 
