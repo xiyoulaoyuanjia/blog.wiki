@@ -62,4 +62,15 @@
 
 [404 你懂得](http://www.cnblogs.com/lhb25/archive/2012/08/04/really-cool-and-creative-404-error-pages.html)
 
+[The TIME-WAIT state in TCP and Its Effect on Busy Servers](http://www.isi.edu/touch/pubs/infocomm99/infocomm99-web/)
+
+[How to Make GIF Animation on Linux](http://www.ehow.com/how_7211144_make-gif-animation-linux.html)
+
+[Another Step-by-Step SqlAlchemy Tutorial](http://www.blog.pythonlibrary.org/2010/02/03/another-step-by-step-sqlalchemy-tutorial-part-1-of-2/)
+
+[A Simple SqlAlchemy 0.7 / 0.8 Tutorial](http://www.blog.pythonlibrary.org/2012/07/01/a-simple-sqlalchemy-0-7-0-8-tutorial/)
+
+
+
+
 
