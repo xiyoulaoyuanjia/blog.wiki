@@ -70,7 +70,9 @@
 
 [A Simple SqlAlchemy 0.7 / 0.8 Tutorial](http://www.blog.pythonlibrary.org/2012/07/01/a-simple-sqlalchemy-0-7-0-8-tutorial/)
 
+[jquery 翻页插件](http://www.linuxeden.com/html/news/20130514/139202.html)
 
+[gevent-tutorial](http://sdiehl.github.io/gevent-tutorial/#introduction)
 
 
 
