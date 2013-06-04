@@ -75,3 +75,8 @@
 [gevent-tutorial](http://sdiehl.github.io/gevent-tutorial/#introduction)
 
 [8款效果精美的 jQuery 加载动画和进度条插件](http://www.cnblogs.com/lhb25/archive/2012/10/24/jquery-loading-animation-and-progress-bar-plugins.html)
+
+[How to Install MediaWiki on Ubuntu 12.04](https://www.digitalocean.com/community/articles/how-to-install-mediawiki-on-ubuntu-12-04)
+
+
+
