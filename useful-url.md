@@ -78,5 +78,12 @@
 
 [How to Install MediaWiki on Ubuntu 12.04](https://www.digitalocean.com/community/articles/how-to-install-mediawiki-on-ubuntu-12-04)
 
+[amqp-concepts](http://www.rabbitmq.com/tutorials/amqp-concepts.html)
+
+[rabbitmq 翻译](http://adamlu.net/dev/2011/09/rabbitmq-get-started/)
+
+[turning-vim-into-a-modern-python-ide](http://sontek.net/blog/detail/turning-vim-into-a-modern-python-ide)
+
+[turning-vim-into-a-modern-python-ide 翻译](http://python.42qu.com/11180003)
 
 
