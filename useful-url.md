@@ -86,4 +86,4 @@
 
 [turning-vim-into-a-modern-python-ide 翻译](http://python.42qu.com/11180003)
 
-
+[GIL 和 ctypes](http://zhuoqiang.me/python-thread-gil-and-ctypes.html)
