@@ -94,9 +94,9 @@
 
 [eventlet并发原理分析](https://github.com/stanzgy/wiki/blob/master/openstack/inside-eventlet-concurrency.md)
 
-(gpg入门教程)[http://www.ruanyifeng.com/blog/2013/07/gpg.html]
+[gpg入门教程](http://www.ruanyifeng.com/blog/2013/07/gpg.html)
 
-(apt-get http-proxy代理)[https://help.ubuntu.com/community/AptGet/Howto#Setting_up_apt-get_to_use_a_http-proxy]
+[apt-get http-proxy代理](https://help.ubuntu.com/community/AptGet/Howto#Setting_up_apt-get_to_use_a_http-proxy)
 
 [fctix 配置](http://fcitx.github.io/handbook/chapter-config-env.html)
 
