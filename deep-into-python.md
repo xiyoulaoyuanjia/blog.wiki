@@ -268,11 +268,14 @@ The expression x if C else y first evaluates the condition, C (not x); if C is t
 
 **twisted 特点 1. 全面的协议. 2. 面向事件的网络编程**
 
+**持久话 sys.path**    
+export PYTHONPATH=/opt/stack/ceilometer
+另外一种方法就是在 dist-packages 目录下面增加 .pth 文件 。
+devstack 就是这么做的。  /usr/local/lib/python2.7/dist-packages/easy-install.pth  写了 devstack 模块 加载顺序的。
 
 
-
-
-
+可以使用pyflakes 对python代码做语法检查..比较方便的是集成到vim 中去.这样以后每次保存的时候可以执行
+pyflakes 做检查!
 
 
 
