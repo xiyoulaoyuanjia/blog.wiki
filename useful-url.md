@@ -87,3 +87,20 @@
 [turning-vim-into-a-modern-python-ide 翻译](http://python.42qu.com/11180003)
 
 [GIL 和 ctypes](http://zhuoqiang.me/python-thread-gil-and-ctypes.html)
+
+[随机字符串生成器](http://chancejs.com/) 
+
+[openstack 资料博客大全](http://planet.openstack.org/)
+
+[eventlet并发原理分析](https://github.com/stanzgy/wiki/blob/master/openstack/inside-eventlet-concurrency.md)
+
+(gpg入门教程)[http://www.ruanyifeng.com/blog/2013/07/gpg.html]
+
+(apt-get http-proxy代理)[https://help.ubuntu.com/community/AptGet/Howto#Setting_up_apt-get_to_use_a_http-proxy]
+
+[fctix 配置](http://fcitx.github.io/handbook/chapter-config-env.html)
+
+[virtualenv tutorial in chinese](https://virtualenv-chinese-docs.readthedocs.org/en/latest/)
+
+[difference between __init__ and __call__?](http://stackoverflow.com/questions/9663562/what-is-difference-between-init-and-call-in-python)
+
