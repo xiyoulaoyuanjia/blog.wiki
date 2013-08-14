@@ -110,3 +110,5 @@
 
 [pip 安装缓存包](https://pypi.python.org/pypi/proxypypi)
 
+[从 screen 切换到 tmux](http://linuxtoy.org/archives/from-screen-to-tmux.html)
+
