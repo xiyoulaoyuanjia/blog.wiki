@@ -114,3 +114,6 @@
 
 [使用 Bandersnatch pypi 源](http://www.chenshake.com/centos-6-4-pypi-local-source-production/#Bandersnatch)
 
+[gitlab 搭建](http://www.chenshake.com/centos-6-4-installing-and-using-gitlab/)
+
+[Ubuntu 12.04 Gitolite 安装指南 ](http://blog.chinaunix.net/uid-20940095-id-3340707.html)
