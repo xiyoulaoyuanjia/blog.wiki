@@ -108,6 +108,5 @@
 
 [如何判断用户是否访问过某个网址] (http://oldj.net/article/browser-history-sniffing/)
 
-
-
+[pip 安装缓存包](https://pypi.python.org/pypi/proxypypi)
 
