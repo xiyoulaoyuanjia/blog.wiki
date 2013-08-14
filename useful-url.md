@@ -104,3 +104,10 @@
 
 [difference between __init__ and __call__?](http://stackoverflow.com/questions/9663562/what-is-difference-between-init-and-call-in-python)
 
+[why-are-event-driven-servers-so-great)](http://andrewbrobinson.com/2012/01/27/why-are-event-driven-servers-so-great/)
+
+[如何判断用户是否访问过某个网址] (http://oldj.net/article/browser-history-sniffing/)
+
+
+
+
