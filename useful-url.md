@@ -112,3 +112,5 @@
 
 [从 screen 切换到 tmux](http://linuxtoy.org/archives/from-screen-to-tmux.html)
 
+[使用 Bandersnatch pypi 源](http://www.chenshake.com/centos-6-4-pypi-local-source-production/#Bandersnatch)
+
