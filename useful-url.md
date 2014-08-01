@@ -117,3 +117,7 @@
 [gitlab 搭建](http://www.chenshake.com/centos-6-4-installing-and-using-gitlab/)
 
 [Ubuntu 12.04 Gitolite 安装指南 ](http://blog.chinaunix.net/uid-20940095-id-3340707.html)
+
+[rtmplite -flash rtmp server in python](https://code.google.com/p/rtmplite/)
+
+
