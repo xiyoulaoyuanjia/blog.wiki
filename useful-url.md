@@ -121,3 +121,6 @@
 [rtmplite -flash rtmp server in python](https://code.google.com/p/rtmplite/)
 
 [docker中文介绍](http://liubin.org/2014/08/11/docker-cloud-app-delivery-style/)
+
+[cookie 安全相关](http://shaoshuai.me/tech/2014/08/16/cookie-theft-and-session-hijacking.html)
+
