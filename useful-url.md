@@ -132,3 +132,4 @@
 
 [ 软件逆向 初学者](https://github.com/dennis714/RE-for-beginners)
 
+[在线分析shell命令的网址](http://explainshell.com/)
