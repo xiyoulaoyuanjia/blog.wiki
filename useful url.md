@@ -16,6 +16,10 @@
 
 [many calendars for blogs](http://www.vertex42.com/calendars/calendars-for-blogs.html)
 
+[如何判断一个技术(中间件/库/工具)的靠谱程度？](http://gulu-dev.com/post/2014-07-28-tech-evaluation)
+
+
+
 
 [most layout](http://www.aa25.cn/layout/)
 
