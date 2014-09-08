@@ -128,3 +128,4 @@
 
 [如何测试云硬盘 ssd sata ](https://www.ustack.com/blog/how-benchmark-ebs/)
 
+[cors 跨域请求介绍](http://laogao.me/blog/2014/08/23/cors-notes/)
