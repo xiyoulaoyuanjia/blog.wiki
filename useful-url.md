@@ -137,3 +137,5 @@
 [ 软件逆向 初学者](https://github.com/dennis714/RE-for-beginners)
 
 [在线分析shell命令的网址](http://explainshell.com/)
+
+[如何判断一个技术(中间件/库/工具)的靠谱程度？](http://gulu-dev.com/post/2014-07-28-tech-evaluation)
