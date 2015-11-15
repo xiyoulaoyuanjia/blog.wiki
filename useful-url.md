@@ -147,3 +147,5 @@
 [JAD Java Decompiler Download Mirror](http://varaneckas.com/jad/)
 
 [flag counter](http://s03.flagcounter.com/faq.html )
+
+[emoji list](http://www.emoji-cheat-sheet.com/)
