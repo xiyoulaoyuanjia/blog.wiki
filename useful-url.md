@@ -149,3 +149,6 @@
 [flag counter](http://s03.flagcounter.com/faq.html )
 
 [emoji list](http://www.emoji-cheat-sheet.com/)
+
+[Share and discover the best programming tutorials and courses online.](http://hackr.io/tutorials/javascript)
+
