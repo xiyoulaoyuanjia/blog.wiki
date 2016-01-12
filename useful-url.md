@@ -152,8 +152,8 @@
 
 [Share and discover the best programming tutorials and courses online.](http://hackr.io/tutorials/javascript)
 
-[https://www.loggly.com/blog/the-essential-cheat-sheet-for-linux-admins/](linux 速查表)
+[linux 速查表](https://www.loggly.com/blog/the-essential-cheat-sheet-for-linux-admins/)
 
-[http://hyperpolyglot.org/unix-shells](unix shell 对比)
+[unix shell 对比](http://hyperpolyglot.org/unix-shells)
 
-[http://www.bootcss.com/p/chart.js/docs/](chart.js 使用)
+[chart.js 使用](http://www.bootcss.com/p/chart.js/docs/)
