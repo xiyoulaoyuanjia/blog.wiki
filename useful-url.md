@@ -155,3 +155,5 @@
 [https://www.loggly.com/blog/the-essential-cheat-sheet-for-linux-admins/](linux 速查表)
 
 [http://hyperpolyglot.org/unix-shells](unix shell 对比)
+
+[http://www.bootcss.com/p/chart.js/docs/](chart.js 使用)
